@@ -1,0 +1,32 @@
+[plugin]
+id = "ai.steven.steam.dynamic-collections-plus"
+name = "Dynamic Collections Plus"
+version = "1.2.0"
+author = "Haulien"
+description = "Adds Non-Steam and Demo filters to Steam's dynamic collections (desktop library and Big Picture)."
+
+[backend]
+entry = "backend/main.lua"
+sources = ["backend/**/*.lua"]
+
+[frontend]
+entry = "frontend/index.tsx"
+
+[compiler]
+# auto = detect the Millennium install and drop the built plugin straight into it
+output_path = "auto"
+# Pins the compiler version used by GitHub Actions and the Millennium plugin database.
+starlight_version = "1.1.7"
+
+[dev]
+auto_restart = true
+reload_steamui_when = "both"
+
+[logger]
+padding = 0
+backend_prefix  = "BCK"
+frontend_prefix = "FRT"
+webview_prefix  = "WEB"
+
+[patches]
+debug = true
